@@ -1,0 +1,22 @@
+{
+  "hola": {
+    "archivo": "hola.webm",
+    "credito": "LSC50 · Florez y colaboradores · CC BY 4.0"
+  },
+  "buenos-dias": {
+    "archivo": "buenos-dias.webm",
+    "credito": "LSC50 · Florez y colaboradores · CC BY 4.0"
+  },
+  "buenas-tardes": {
+    "archivo": "buenas-tardes.webm",
+    "credito": "LSC50 · Florez y colaboradores · CC BY 4.0"
+  },
+  "buenas-noches": {
+    "archivo": "buenas-noches.webm",
+    "credito": "LSC50 · Florez y colaboradores · CC BY 4.0"
+  },
+  "adios": {
+    "archivo": "adios.webm",
+    "credito": "LSC50 · Florez y colaboradores · CC BY 4.0"
+  }
+}

@@ -1,0 +1,55 @@
+.saludo-resumen h1 + p { max-width: 55ch; color: #64736A; line-height: 1.6; }
+
+.ruta-saludos ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: .6rem 0 0;
+  padding: .7rem 0;
+  border-block: 1px solid #E2E8E1;
+  list-style: none;
+}
+.ruta-saludos a {
+  display: inline-block;
+  padding: .6rem .75rem;
+  border-radius: 10px;
+  color: #183C3B;
+  font-size: .84rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.ruta-saludos a:hover { background: #DCE9DF; }
+.ruta-saludos [aria-current='page'] { color: white; background: #183C3B; }
+
+.visor-saludos { height: 480px; min-height: 0; padding: 0; overflow: hidden; }
+.video-saludo { display: block; width: 100%; height: 100%; border: 0; object-fit: contain; background: #183C3B; }
+.referencia-saludo { display: grid; place-items: center; height: 100%; padding: .65rem; }
+.referencia-saludo img { max-width: 100%; max-height: 90%; object-fit: contain; }
+.ajustes-saludos, .controles-video {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .85rem;
+  margin-top: 1rem;
+}
+.ajustes-saludos label { display: inline-flex; gap: .3rem; align-items: center; font-size: .88rem; }
+.ajustes-saludos input { accent-color: #287C73; }
+.seguimiento-saludos { display: flex; flex-wrap: wrap; gap: .45rem .85rem; }
+.credito-video { color: #183C3B; font-size: .85rem; overflow-wrap: anywhere; }
+
+.reintentar-saludo {
+  padding: .6rem .85rem;
+  border: 1px solid #287C73;
+  border-radius: 22px;
+  background: white;
+  color: #183C3B;
+  font: inherit;
+  cursor: pointer;
+}
+.reintentar-saludo:hover { background: #DCE9DF; }
+.pasos-saludo { margin-block: 1.35rem 0; }
+.paso-siguiente { margin-left: auto; }
+
+@media (max-width: 768px) {
+  .pagina-saludos :is(.visor-camara, .visor-saludos) { min-height: 0; height: clamp(220px, 50vw, 360px); }
+}
